@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Katalog aneka roti Ghiyas Bakery.">
+    <title>Ghiyas Bakery — Aneka Roti</title>
+
+    <!-- Logo website -->
+    <link rel="icon" href="GHIYASb.png">
+
+    <!-- Memanggil CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a class="brand" href="#beranda">
+            <img src="GHIYASb.png" alt="Ghiyas Bakery">
+            <span>
+                <strong>GHIYAS</strong>
+                <small>BAKERY</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <a href="#beranda">Beranda</a>
+            <a href="#katalog">Katalog</a>
+            <a href="#tentang">Tentang</a>
+
+            <a class="nav-order"
+               href="https://wa.me/6283847753655"
+               target="_blank">
+                Pesan Sekarang ↗
+            </a>
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="beranda">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    ANEKA ROTI • KAPUH, KANDANGAN
+                </span>
+
+                <h1>
+                    Temukan roti
+                    <br>
+                    <em>favoritmu.</em>
+                </h1>
+
+                <p>
+                    Beragam pilihan roti untuk menemani hari.
+                    Lihat katalog kami dan pesan dengan mudah
+                    melalui WhatsApp.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button primary" href="#katalog">
+                        Lihat Katalog ↓
+                    </a>
+
+                    <a class="text-link"
+                       href="https://wa.me/6283847753655"
+                       target="_blank">
+                        Hubungi Kami ↗
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span class="dot"></span>
+                    Melayani pemesanan melalui WhatsApp
+                </div>
+
+            </div>
+
+
+            <!-- ILUSTRASI ROTI -->
+            <div class="hero-art">
+
+                <div class="sun"></div>
+
+                <div class="bread bread-one">🥐</div>
+                <div class="bread bread-two">🍞</div>
+                <div class="bread bread-three">🥯</div>
+
+                <div class="art-label">
+                    <strong>Freshly Baked</strong>
+                    <small>Made with care</small>
+                </div>
+
+                <span class="sparkle s1">✳</span>
+                <span class="sparkle s2">✦</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- KATALOG -->
+        <section class="catalog section" id="katalog">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">PILIHAN UNTUKMU</span>
+                    <h2>Katalog <em>roti</em></h2>
+                </div>
+
+                <p>
+                    Pilih produk yang kamu suka
+                    <br>
+                    dan tanyakan ketersediaannya.
+                </p>
+
+            </div>
+
+
+            <!-- FILTER DAN SEARCH -->
+            <div class="catalog-tools">
+
+                <div class="filters" id="filters">
+
+                    <button class="filter active"
+                            data-category="Semua">
+                        Semua
+                    </button>
+
+                    <button class="filter"
+                            data-category="Roti manis">
+                        Roti Manis
+                    </button>
+
+                    <button class="filter"
+                            data-category="Roti gurih">
+                        Roti Gurih
+                    </button>
+
+                    <button class="filter"
+                            data-category="Lainnya">
+                        Lainnya
+                    </button>
+
+                </div>
+
+
+                <label class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari produk..."
+                    >
+                </label>
+
+            </div>
+
+
+            <!-- PRODUK AKAN DIMUNCULKAN OLEH JAVASCRIPT -->
+            <div class="product-grid" id="productGrid">
+            </div>
+
+            <p class="catalog-hint">
+                * Harga dan produk dapat berubah.
+                Hubungi kami untuk informasi terbaru.
+            </p>
+
+        </section>
+
+
+        <!-- TENTANG KAMI -->
+        <section class="about section" id="tentang">
+
+            <div class="about-mark">
+                G<span>.</span>
+            </div>
+
+            <div>
+
+                <span class="eyebrow">
+                    KENALAN DENGAN KAMI
+                </span>
+
+                <h2>
+                    Roti untuk setiap
+                    <br>
+                    <em>momen.</em>
+                </h2>
+
+                <p>
+                    Ghiyas Bakery menyediakan aneka pilihan
+                    roti untuk dinikmati bersama keluarga,
+                    teman, atau sebagai teman beraktivitas.
+                </p>
+
+                <a class="text-link"
+                   href="https://www.instagram.com/ghiyasbakery/"
+                   target="_blank">
+                    Ikuti Instagram kami ↗
+                </a>
+
+            </div>
+
+
+            <div class="about-contact">
+
+                <span class="eyebrow">
+                    KUNJUNGI / HUBUNGI
+                </span>
+
+                <strong>Ghiyas Bakery</strong>
+
+                <p>
+                    Jl. Lingkungan Mesjid Al Hidayah,
+                    Kapuh, Kec. Simpur, Kandangan.
+                </p>
+
+                <a href="https://wa.me/6283847753655"
+                   target="_blank">
+                    WhatsApp: 0838-4775-3655 ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a class="footer-brand" href="#beranda">
+            GHIYAS BAKERY
+            <span>© 2027</span>
+        </a>
+
+        <span>Dibuat dengan sepenuh hati.</span>
+
+        <a href="#beranda">
+            Kembali ke atas ↑
+        </a>
+
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP -->
+    <a class="floating-wa"
+       href="https://wa.me/6283847753655"
+       target="_blank">
+
+        ☏
+        <span>Pesan via WhatsApp</span>
+
+    </a>
+
+
+    <!-- Memanggil JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
