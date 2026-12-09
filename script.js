@@ -266,3 +266,10 @@ document.querySelectorAll("#mainNav a").forEach(link => {
    ================================= */
 
 renderProducts();
+// Footer year automatically updates
+const footer = document.querySelector("footer p");
+
+if (footer) {
+    footer.textContent =
+        `© ${new Date().getFullYear()} YAS. All rights reserved.`;
+}
