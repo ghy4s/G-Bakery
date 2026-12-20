@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lihat katalog produk Ghiyas Bakery.">
+    <title>GHIYAS BAKERY — Katalog</title>
+    <link rel="icon" href="GHIYASb.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="catalog">
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <img src="GHIYASb.png" alt="Ghiyas Bakery">
+        <span><strong>GHIYAS</strong><small>BAKERY</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Buka menu" aria-expanded="false">☰</button>
+
+    <nav id="mainNav">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="tentang.html">Tentang</a>
+        <a class="nav-order" href="https://wa.me/6283847753655"
+           target="_blank" rel="noopener">Pesan Sekarang ↗</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <span class="eyebrow">PILIHAN UNTUKMU</span>
+        <h1>Katalog <em>roti.</em></h1>
+        <p>Temukan pilihan roti yang cocok untukmu.</p>
+    </section>
+
+    <section class="catalog section">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">GHIYAS BAKERY</span>
+                <h2>Semua <em>produk</em></h2>
+            </div>
+            <p>
+                Pilih produk yang kamu suka
+                dan tanyakan ketersediaannya.
+            </p>
+        </div>
+
+        <div class="catalog-tools">
+
+            <div class="filters" id="filters">
+                <button class="filter active" data-category="Semua">Semua</button>
+                <button class="filter" data-category="Roti manis">Roti Manis</button>
+                <button class="filter" data-category="Roti gurih">Roti Gurih</button>
+                <button class="filter" data-category="Lainnya">Lainnya</button>
+            </div>
+
+            <label class="search-box">
+                <span>⌕</span>
+                <input type="search" id="searchInput"
+                       placeholder="Cari produk..." autocomplete="off">
+            </label>
+
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <p class="catalog-hint">
+            * Harga dan produk dapat berubah.
+            Hubungi kami untuk informasi terbaru.
+        </p>
+
+    </section>
+
+    <section class="catalog-contact">
+        <h2>Ingin bertanya tentang produk?</h2>
+        <p>Hubungi Ghiyas Bakery untuk informasi lebih lanjut.</p>
+        <a class="button primary"
+           href="https://wa.me/6283847753655"
+           target="_blank" rel="noopener">Hubungi WhatsApp ↗</a>
+    </section>
+
+</main>
+
+<footer>
+    <a class="footer-brand" href="index.html">
+        GHIYAS BAKERY <span>© <span class="year"></span></span>
+    </a>
+    <span>Dibuat dengan sepenuh hati.</span>
+    <a href="#">Kembali ke atas ↑</a>
+</footer>
+
+<a class="floating-wa" href="https://wa.me/6283847753655"
+   target="_blank" rel="noopener">
+    ☏ <span>Pesan via WhatsApp</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
